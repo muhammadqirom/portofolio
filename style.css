@@ -1,0 +1,11 @@
+:root{--bg:#f4f6fb;--ink:#141a2e;--accent:#2f4bff;--font:'Space Grotesk'}
+body{background:var(--bg);color:var(--ink);font-family:var(--font),sans-serif}
+.hero{min-height:70vh}
+h1{font-size:clamp(2.8rem,10vw,6.5rem);font-weight:700;line-height:.95;overflow-wrap:anywhere}
+.lead,#about{max-width:38rem;white-space:pre-line}
+.btn-accent,.btn-accent:hover{background:var(--accent);color:#fff}
+.work{border-top:4px solid var(--accent);padding-top:.75rem}
+.work img,.work video,.work iframe{width:100%;aspect-ratio:4/3;object-fit:cover;border:0}
+.work p{white-space:pre-line}
+.work a{color:var(--accent)}
+#lottie{max-width:320px;margin:auto}
