@@ -35,7 +35,7 @@ export default async req => {
     const body = await req.json();
     if (!password || body.password !== password) {
       await new Promise(r => setTimeout(r, 1500));
-      return json({ error: 'Kata sandi salah' }, 401);
+      return json({ error: password ? 'Kata sandi salah' : 'ADMIN_PASSWORD belum terbaca' }, 401);
     }
     const exp = String(Date.now() + 8 * 3600e3);
     return json({ ok: true }, 200, { 'set-cookie': `s=${exp}.${await sign(exp, password)}; HttpOnly; Secure; SameSite=Strict; Path=/; Max-Age=28800` });
