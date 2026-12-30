@@ -30,7 +30,7 @@ export default async req => {
   const site = (await store.get('site', { type: 'json' })) || { settings: {}, posts: [] };
   if (p === '/api/site' && m === 'GET') return json(site);
 
-  const password = Netlify.env.get('ADMIN_PASSWORD');
+  const password = (Netlify.env.get('ADMIN_PASSWORD') || '').trim();
   if (p === '/api/login' && m === 'POST') {
     const body = await req.json();
     if (!password || body.password !== password) {
