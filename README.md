@@ -1,2 +1,2 @@
 # portofolio
-portofolio organisasi ipnu ippnu
+portofolio organisasi ipnu ippnu jenggot
